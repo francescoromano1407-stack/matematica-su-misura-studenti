@@ -15,9 +15,15 @@ Per scaricare i pacchetti da questo repository occorre accedere a GitHub con un 
 | Computer | [Matematica_modulare.zip][zip] (184 MB) | Estrai l’intero archivio in una cartella e apri `Matematica_su_misura.html` con un browser aggiornato. Al primo avvio il caricamento dei materiali richiede qualche secondo. |
 | Android (8 o successivo) | [Matematica-su-misura-3.0.3.apk][apk] (120 MB) | Installa l’app, che contiene già tutti i materiali (non serve lo ZIP). Assicurati che Android System WebView sia aggiornato. |
 
-Su **iPad** puoi consultare direttamente da GitHub la [guida rapida](docs/corso/LEGGIMI.txt) e il [documento sulle basi pedagogiche](docs/basi-pedagogiche.pdf), mentre per usare il corso completo occorre un computer o un dispositivo Android (il file APK è solo per Android).
-
 > Se sul computer compare una pagina bianca, controlla di aver estratto tutto lo ZIP mantenendo `Matematica_su_misura.html` accanto alle sue sottocartelle. Se scarichi dalla pagina *Releases*, prendi `Matematica_modulare.zip` tra gli allegati della versione ed evita gli archivi *Source code*.
+
+### Come aprire il corso su Mac, iPad e iPhone
+
+Su **Mac**, scarica [Matematica_modulare.zip][zip] e fai doppio clic sull’archivio nel Finder per estrarlo. Nella cartella ottenuta, fai clic con il tasto destro su `Matematica_su_misura.html` e scegli **Apri con → Safari** o un altro browser aggiornato.
+
+Su **iPad e iPhone**, tocca lo ZIP nell’app **File** per estrarlo. Apri la nuova cartella e tocca `Matematica_su_misura.html`. Potresti vedere solo un’anteprima se l’app non riesce a caricare gli esercizi e le animazioni dalle sottocartelle.
+
+La compatibilità del corso completo sui dispositivi Apple è ancora da verificare. Per leggere i capitoli e guardare le animazioni su iPad o iPhone, puoi anche esportare il quaderno da un computer con **PDF + MP4 (ZIP)** e trasferirlo sul dispositivo.
 
 ## Le versioni dei moduli (A, B e Base)
 
@@ -72,11 +78,23 @@ Ogni test apre soltanto il modulo successivo, mentre il ventesimo è la verifica
 - [Impronte SHA-256 dei pacchetti][impronte]
 - [Licenze e crediti delle registrazioni](docs/corso/licenses/)
 
-## Crediti
+## Ideazione e contributi
 
-**[Francesco Romano](https://github.com/francescoromano1407-stack)**, coideatore. Coordina lo sviluppo della piattaforma e ne cura la revisione tecnica.
+### [Francesco Romano](https://github.com/francescoromano1407-stack)
 
-**[Matteo Bonin](https://github.com/matteobonin-trying)**, coideatore. È il referente del progetto. Coordina il gruppo e i progetti pilota, monitora i risultati e cura il trasferimento delle competenze.
+**Coideatore · Sviluppo tecnologico e progettazione dell’interfaccia**
+
+Coordina lo sviluppo della piattaforma e ne cura la revisione tecnica. Progetta l’interfaccia e realizza le funzionalità interattive del corso.
+
+`#CoIdeazione` `#WebDevelopment` `#WebDesign` `#UIUXDesign` `#EducationalTechnology`
+
+### [Matteo Bonin](https://github.com/matteobonin-trying)
+
+**Coideatore · Coordinamento progettuale e sperimentazione didattica**
+
+È il referente del progetto. Coordina il gruppo e i progetti pilota, monitora i risultati e cura il trasferimento delle competenze. Contribuisce a definire la metodologia didattica del corso.
+
+`#CoIdeazione` `#LearningSciences` `#ProjectManagement` `#InstructionalDesign` `#KnowledgeTransfer`
 
 [zip]: https://github.com/francescoromano1407-stack/matematica-su-misura-studenti/releases/download/v3.0.3/Matematica_modulare.zip
 [apk]: https://github.com/francescoromano1407-stack/matematica-su-misura-studenti/releases/download/v3.0.3/Matematica-su-misura-3.0.3.apk
