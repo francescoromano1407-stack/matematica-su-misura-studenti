@@ -4,7 +4,7 @@ Raccolta di appunti, spiegazioni, animazioni ed esercizi svolti per il corso di 
 
 [Scarica il corso per computer][zip] · [Scarica l’app Android][apk] · [Guida rapida (IT/EN)](docs/corso/LEGGIMI.txt)
 
-[![Anteprima di Matematica su misura: grafico della tangente a una parabola, 20 moduli, 100 esercizi svolti e 31 animazioni.](anteprima.png)][versione]
+https://github.com/user-attachments/assets/68068156-2519-440f-9fdf-c89e1daf21f9
 
 ## Download e avvio
 
@@ -80,7 +80,7 @@ Ogni test apre soltanto il modulo successivo, mentre il ventesimo è la verifica
 
 ## Ideazione e contributi
 
-### [Francesco Romano](https://github.com/francescoromano1407-stack)
+### [Francesco Romano](https://github.com/francescoromano1407-stack) · [LinkedIn](https://www.linkedin.com/in/francesco-romano-9b625a42b/)
 
 **Coideatore · Sviluppo tecnologico e progettazione dell’interfaccia**
 
@@ -88,7 +88,7 @@ Coordina lo sviluppo della piattaforma e ne cura la revisione tecnica. Progetta 
 
 `#CoIdeazione` `#WebDevelopment` `#WebDesign` `#UIUXDesign` `#EducationalTechnology`
 
-### [Matteo Bonin](https://github.com/matteobonin-trying)
+### [Matteo Bonin](https://github.com/matteobonin-trying) · [LinkedIn](https://www.linkedin.com/in/matteo-bonin-306446337/)
 
 **Coideatore · Coordinamento progettuale e sperimentazione didattica**
 
