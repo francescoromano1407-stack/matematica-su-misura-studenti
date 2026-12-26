@@ -10,7 +10,7 @@ https://github.com/user-attachments/assets/68068156-2519-440f-9fdf-c89e1daf21f9
 
 ## Architettura didattica e flusso di utilizzo
 
-1. **Accesso offline-first:** una volta scaricato il pacchetto da questo repository (è richiesto un account GitHub autorizzato), la piattaforma opera interamente in locale senza necessità di connessione o autenticazione.
+1. **Download e uso offline.** Puoi scaricare il corso senza un account GitHub e studiare offline senza registrarti.
 2. **Selezione del percorso cognitivo:** per ogni modulo è possibile impostare l’approccio espositivo preferito — deduttivo (**Versione A**), induttivo (**Versione B**) o aderente alle lezioni (**Versione Base**).
 3. **Valutazione formativa e sintesi:** gli esercizi guidati e i test di sblocco orientano il ripasso autonomo, consentendo di generare un quaderno PDF su misura (con animazioni MP4 allegate o sorgente LaTeX).
 
