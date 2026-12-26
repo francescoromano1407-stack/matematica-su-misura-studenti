@@ -1,10 +1,18 @@
 # Matematica su misura
 
-Raccolta di appunti, spiegazioni, animazioni ed esercizi svolti per il corso di **Matematica per l’economia I** (20 moduli, 100 esercizi e 31 animazioni). Puoi seguire il percorso dall’inizio oppure lavorare solo sugli argomenti che ti servono, componendo alla fine un quaderno PDF con i capitoli scelti.
+**Matematica su misura** è un sistema di studio modulare nato dall’esperienza di due studenti di Economia e Commercio dell’Università di Torino. I materiali di questa edizione partono dagli appunti delle lezioni di **Matematica per l’economia I (SEM0096)** dell’anno accademico **2025/2026**, presso il Dipartimento di Scienze Economico-Sociali e Matematico-Statistiche (ESOMAS).
+
+Nei **20 moduli** trovi spiegazioni, **100 esercizi svolti** e **31 animazioni**. Per ogni argomento puoi partire da una regola o da un esempio, metterti alla prova e raccogliere in un quaderno PDF i capitoli che ti servono.
 
 [Scarica il corso per computer][zip] · [Scarica l’app Android][apk] · [Guida rapida (IT/EN)](docs/corso/LEGGIMI.txt)
 
 https://github.com/user-attachments/assets/68068156-2519-440f-9fdf-c89e1daf21f9
+
+## E se segui un altro corso?
+
+Confronta gli [argomenti del corso](#argomenti-del-corso) con il programma del tuo esame e scegli i moduli che ti interessano. Gli argomenti e i prerequisiti possono variare anche tra edizioni dello stesso corso.
+
+Il sistema è pensato per essere **esteso ad altri insegnamenti**, costruendo moduli con esempi, spiegazioni e verifiche adatti a ciascuna materia. Un modulo di statistica, per esempio, potrebbe partire da una domanda sugli affitti di cinque appartamenti. Se raddoppia solo l’affitto più alto, come cambiano la media e la mediana? Prova a prevederlo, verifica con i calcoli e annota nel quaderno come spiegheresti la differenza.
 
 ## Download e avvio
 
