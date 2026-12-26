@@ -1,0 +1,203 @@
+/* Shared interaction requirements; original PDFs and paper sheets keep their colours. */
+:root {
+  --control-line: #64796d;
+  --focus-ring: #155b48
+;
+}
+:root[data-theme=dark] {
+  --control-line: #8ba69a;
+  --focus-ring: #a8f0d1
+;
+}
+:is(button,input,select,textarea,summary,[tabindex]):focus-visible, a:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+:is(button,a,input,select,textarea,summary,[tabindex]) {
+  scroll-margin-block: 24px;
+}
+:is(button,select,summary,input:not([type=checkbox]):not([type=radio]):not([type=range])) {
+  min-height: 24px;
+}
+:is(.textbutton,.iconbutton,.play-icon) {
+  min-width: 24px;
+  min-height: 28px;
+}
+:is(.primary,.secondary-button,.navitem,.sidebar-toggle) {
+  min-height: 40px;
+}
+:is(.secondary-button,.choice,.quiz-option,input:not([type=range]):not([type=color]),select,textarea) {
+  border-color: var(--control-line);
+}
+.accessibility-guide {
+  font-size: 1rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.accessibility-guide h3 {
+  margin-block: 24px 12px;
+  font-size: 1.15rem;
+}
+.accessibility-guide li {
+  margin-block: 10px;
+}
+.accessibility-guide label {
+  display: block;
+  font-weight: 600;
+  margin-block: 12px;
+}
+.accessibility-guide textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--control-line);
+  padding: 10px;
+  margin-bottom: 12px;
+}
+.accessibility-guide a {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+#modal-title:focus {
+  outline: none;
+}
+#modal {
+  scroll-padding-block: 20px;
+}
+#toast {
+  pointer-events: none;
+}
+.skip {
+  z-index: 100;
+}
+.site-footer,.module-number,.contents button small,.contents button .mini,.contents button.is-excluded {
+  color: var(--muted);
+}
+.module-top h2 {
+  font:
+    600 15px/1.35 "Segoe UI",Arial,sans-serif;
+  margin: 0 0 3px;
+}
+.quiz h3 {
+  font-size: 14px;
+  margin: 10px 0;
+}
+#formula-symbols button {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  max-width: 140px;
+}
+.formula-symbol-label {
+  font-size: 11px;
+  line-height: 1.4;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.stats {
+  grid-template-columns: repeat(4,minmax(0,1fr));
+}
+.stat {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.profile-controls {
+  flex-wrap: wrap;
+}
+.profile-controls input {
+  min-width: 0;
+  max-width: 100%;
+  flex: 1 1 180px;
+}
+:is(h1,h2,h3,h4,button,label,.smallprint) {
+  overflow-wrap: anywhere;
+}
+#formula-mathfield:focus-within {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+#math-keyboard-region {
+  position: fixed;
+  inset: auto 0 0;
+  height: 0;
+  z-index: 105;
+  --keyboard-accent-color: var(--teal);
+  --keyboard-background: var(--soft,#e6ece3);
+  --keyboard-toolbar-text: var(--ink);
+  --keyboard-toolbar-text-active: var(--teal);
+  --keycap-background: var(--surface,#fffdf8);
+  --keycap-text: var(--ink);
+  --keycap-background-hover: var(--green);
+  --keycap-text-hover: var(--ink);
+  --keycap-shift-text: var(--teal);
+  --keycap-primary-background: var(--teal);
+  --keycap-primary-text: var(--paper);
+  --keycap-primary-background-hover: var(--teal);
+  --keycap-text-active: var(--paper);
+  --keycap-text-pressed: var(--paper);
+}
+#math-keyboard-region [role=button]:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: -3px;
+}
+@media (max-width:700px) {
+  .stats {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .module-top h2 {
+    font-size: 14px;
+  }
+  .topbar {
+    height: auto;
+    min-height: 88px;
+    flex-wrap: wrap;
+    padding-block: 12px;
+    gap: 10px;
+  }
+  .topbar-actions {
+    flex-wrap: wrap;
+    gap: 10px;
+    min-width: 0;
+  }
+  .site-footer>* {
+    max-width: 100%;
+  }
+  .actionbar,.resulthead {
+    flex-wrap: wrap;
+  }
+  .quiz-footer {
+    flex-wrap: wrap;
+  }
+  dialog {
+    max-width: calc(100vw - 24px);
+  }
+  .accessibility-guide {
+    min-width: 0;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media (forced-colors:active) {
+  :is(button,input,select,textarea,summary) {
+    border: 1px solid ButtonText;
+  }
+  :is(button,a,input,select,textarea,summary,[tabindex]):focus-visible {
+    outline: 3px solid Highlight;
+  }
+  .choice[aria-pressed=true],.navitem.active {
+    outline: 2px solid Highlight;
+  }
+  .privacy-dot {
+    background: CanvasText;
+  }
+}

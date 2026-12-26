@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Studia matematica per l’economia con appunti, esercizi e animazioni. Apri i 20 moduli nel browser oppure scarica il corso per computer e Android.">
+  <title>Matematica su misura · Matematica per l’economia I</title>
+  <link rel="icon" href="marchio.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="stile.css">
+  <script defer src="portale.js"></script>
+</head>
+<body id="inizio">
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="wrap">
+    <a class="brand" href="#inizio" aria-label="Matematica su misura, inizio"><img src="marchio.svg" width="46" height="46" alt=""><span>Matematica<br>su misura</span></a>
+    <nav aria-label="Principale">
+      <a href="#download">Download</a>
+      <a href="#guida">Guida rapida</a>
+      <a href="#crediti">Crediti</a>
+    </nav>
+    <a class="pubblicazione" href="https://github.com/francescoromano1407-stack" target="_blank" rel="noopener noreferrer">
+      <span>Pubblicazione su GitHub</span>
+      <strong id="editore">Francesco Romano</strong> <b aria-hidden="true">↗</b>
+    </a>
+  </header>
+  <main id="contenuto">
+    <section class="hero wrap" aria-labelledby="titolo">
+      <div>
+        <p class="label">Matematica per l’economia I</p>
+        <h1 id="titolo">Matematica<br><em>su misura</em></h1>
+        <p class="intro">Parti da una regola, da un esempio o dagli appunti del corso. Scegli come studiare ogni argomento e componi il tuo quaderno in PDF.</p>
+        <a class="primary" href="corso/Matematica_su_misura.html">Apri il corso <span aria-hidden="true">→</span></a>
+        <p class="small">Senza account. Il primo avvio può richiedere qualche secondo.</p>
+      </div>
+      <figure aria-labelledby="esempio">
+        <figcaption id="esempio"><span>La tangente</span><i>f(x) = x²</i></figcaption>
+        <svg id="grafico" viewBox="0 0 480 262" role="img" aria-label="Una parabola e la sua tangente nel punto scelto">
+          <defs>
+            <pattern id="carta" width="24" height="24" patternUnits="userSpaceOnUse" y="16">
+              <path d="M24 0H0V24" fill="none" stroke="#bcead3" stroke-opacity=".16"/>
+            </pattern>
+          </defs>
+          <rect width="480" height="262" fill="url(#carta)"/>
+          <path d="M12 208H468m-6 -4 6 4 -6 4M240 253V9m-4 6 4 -6 4 6" stroke="#bde3d5" fill="none"/>
+          <g fill="#e1f3eb" font-family="Georgia,serif" font-size="17" font-style="italic">
+            <text x="452" y="231">x</text><text x="251" y="22">y</text><text x="221" y="227">0</text>
+          </g>
+          <path d="M96 -8 Q240 424 384 -8" fill="none" stroke="#acf0cd" stroke-width="3.5"/>
+          <g id="punto" transform="translate(312 154)">
+            <path id="proiezione" d="M0 0V54" stroke="#ffd3aa" stroke-dasharray="4 4"/>
+            <path id="tangente" d="M-360 0H360" stroke="#ffac70" stroke-width="2.8" transform="rotate(-56.3099)"/>
+            <circle r="8" fill="#ffac70" stroke="#123f37" stroke-width="3"/>
+            <circle r="2" fill="#123f37"/>
+          </g>
+        </svg>
+        <div class="controlli">
+          <label for="ascissa">Sposta il punto</label>
+          <output id="valori" for="ascissa">x = 0,75 · pendenza = 1,5</output>
+          <input type="range" min="-1.25" max="1.25" value="0.75" step="0.05" id="ascissa" aria-describedby="valori">
+        </div>
+      </figure>
+    </section>
+    <div class="wrap numeri" aria-label="Contenuti del corso">
+      <span><b>20</b> moduli</span><span><b>100</b> esercizi svolti</span><span><b>31</b> animazioni</span>
+    </div>
+    <section id="download" class="wrap blocco" aria-labelledby="offline">
+      <div><p class="label">Download</p><h2 id="offline">Studia offline</h2>
+      <p>Scarica una copia per il tuo dispositivo. Prima di cambiare versione, esporta i progressi.</p></div>
+      <div class="righe">
+        <a class="file" href="../../release/Matematica_modulare.zip" download>
+          <span><strong>Corso per computer</strong><small>Estrai lo ZIP e apri Matematica_su_misura.html</small></span>
+          <span class="tipo">ZIP · 184 MB</span><span class="arrow" aria-hidden="true">↓</span>
+        </a>
+        <a class="file" href="../../release/Matematica-su-misura-3.0.3.apk" download>
+          <span><strong>App per Android</strong><small>Versione 3.0.3 · Android 8 o successivo</small></span>
+          <span class="tipo">APK · 120 MB</span><span class="arrow" aria-hidden="true">↓</span>
+        </a>
+        <a href="../../release/SHA256SUMS.txt" class="small check" download>Scarica le impronte SHA-256 per verificare i file</a>
+      </div>
+    </section>
+    <section id="guida" class="wrap blocco" aria-labelledby="aiuto">
+      <div><p class="label">Guida rapida</p><h2 id="aiuto">Primi passi</h2>
+      <a href="corso/LEGGIMI.txt">Guida completa in italiano e inglese</a></div>
+      <div class="righe">
+        <details><summary>Da quale modulo comincio?</summary>
+          <p>Apri il corso e vai in <strong>Argomenti</strong>. Il primo modulo è già disponibile. Per ciascun modulo puoi partire dalla regola (A), da un caso concreto (B) o dagli appunti (Base).</p></details>
+        <details><summary>Come sblocco il modulo successivo?</summary>
+          <p>Con 4 o 5 risposte corrette su 5 lo sblocchi subito. Con 3 ripassa il modulo e conferma. Con 2 o meno riprova. Puoi tentare i test in qualunque ordine. Il risultato serve per orientare lo studio.</p></details>
+        <details><summary>Dove restano i miei progressi?</summary>
+          <p>Restano nel browser o nell’app sul dispositivo. Esportali e poi importali quando cambi dispositivo o versione. Salva separatamente i PDF annotati, gli appunti e i quaderni GeowiType.</p></details>
+        <details><summary>Il corso non si apre sul computer. Cosa controllo?</summary>
+          <p>Estrai l’intero archivio ZIP prima di aprire il file HTML. Tieni le sottocartelle accanto al file e usa un browser aggiornato. Al primo avvio attendi il caricamento dei materiali.</p></details>
+      </div>
+    </section>
+    <section id="crediti" class="wrap blocco" aria-labelledby="titolo-crediti">
+      <div>
+        <p class="label">Il progetto</p>
+        <h2 id="titolo-crediti">I coideatori</h2>
+        <p>Da studenti di Economia e Commercio, Francesco e Matteo hanno ideato Matematica su misura per riunire appunti, esempi ed esercizi di Matematica I in un unico percorso.</p>
+      </div>
+      <div class="persone">
+          <article class="persona">
+            <span class="iniziali" aria-hidden="true">FR</span>
+            <div>
+              <h3>Francesco Romano</h3>
+              <a href="https://github.com/francescoromano1407-stack" target="_blank" rel="noopener noreferrer">@francescoromano1407-stack <span aria-hidden="true">↗</span></a>
+              <p>Coordina lo sviluppo della piattaforma e ne cura la revisione tecnica.</p>
+            </div>
+          </article>
+          <article class="persona">
+            <span class="iniziali" aria-hidden="true">MB</span>
+            <div>
+              <h3>Matteo Bonin</h3>
+              <a href="https://github.com/matteobonin-trying" target="_blank" rel="noopener noreferrer">@matteobonin-trying <span aria-hidden="true">↗</span></a>
+              <p>È il referente del progetto. Coordina il gruppo e i progetti pilota, monitora i risultati e cura il trasferimento delle competenze.</p>
+            </div>
+          </article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>Matematica su misura · Edizione 3.0</span>
+    <a href="basi-pedagogiche.pdf">Basi pedagogiche del progetto (PDF)</a>
+    <a href="#inizio">Torna in alto ↑</a>
+  </footer>
+</body>
+</html>

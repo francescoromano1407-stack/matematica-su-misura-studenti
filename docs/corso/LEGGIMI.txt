@@ -1,0 +1,66 @@
+MATEMATICA SU MISURA - EDIZIONE MODULARE OFFLINE
+
+1. Estrai tutto lo ZIP in una cartella. Apri Matematica_su_misura.html in un
+   browser aggiornato. Conserva insieme HTML e sottocartelle: aprire soltanto
+   l'HTML dentro lo ZIP o copiarlo da solo non basta. Il primo avvio carica i
+   materiali e può richiedere qualche secondo. Non servono account o Internet.
+2. In Preferenze scegli A (dalla regola all'applicazione), B (dai casi alla
+   regola) oppure Base (appunti del corso). Puoi cambiare per ogni modulo.
+   Sono presentazioni diverse, non livelli di abilità o stili dello studente.
+3. In Argomenti il primo modulo è disponibile. Puoi tentare qualsiasi test:
+   ciascuno sblocca solo il successivo, non tutti i precedenti. Con 4 o 5
+   risposte corrette su 5 lo sblocco è immediato; con 3 occorre ripassare e
+   confermare. Con 0-2 riprova. Il test 20 è finale. Ripetere un test non
+   revoca gli sblocchi. La soglia è una regola del sito, non un voto d'esame.
+4. Nel Quaderno scegli cosa includere, leggi i PDF o scarica i materiali.
+   I rimandi ai video usano la libreria locale: conserva l'intera cartella.
+   Per trasferire un quaderno autonomo usa PDF + MP4 (ZIP).
+5. In Leggi un PDF puoi annotare e prendere appunti. Salva separatamente il
+   PDF annotato e il foglio degli appunti con i rispettivi comandi. Formula
+   apre GeowiType (in italiano); MathLive/LaTeX è l'editor alternativo.
+6. Negli Esercizi prova, chiedi un indizio se serve, poi confronta i passaggi.
+   La numerazione non indica una difficoltà crescente. Puoi allenarti solo
+   sui capitoli sbloccati. Gli svolgimenti sono autovalutati: la spunta
+   registra un'attività, non dimostra padronanza. Un nuovo allenamento
+   sostituisce gli appunti della sessione, previa conferma se contengono testo.
+7. Prima di aggiornare, spostare i file, cambiare browser o dispositivo:
+   esporta i progressi dalla dashboard; salva PDF annotati e appunti a parte.
+   Importa i progressi nella nuova copia e controlla che siano presenti.
+   I quaderni GeowiType hanno un backup distinto. Il browser può cancellare
+   i dati locali; la navigazione privata non è adatta a conservarli.
+
+ACCESSIBILITÀ E AIUTO
+Usa Tab e Maiusc+Tab per navigare, Invio/Spazio per i comandi, Esc per chiudere
+le finestre. Sono disponibili tema scuro, testo più grande, zoom e la guida
+Accessibilità e guida. Il tutorial si può riaprire dalla barra superiore.
+La lettura audio riguarda testi dell'interfaccia, non PDF o svolgimenti.
+I PDF hanno un'impaginazione leggibile ma non una certificazione PDF/UA.
+I video sono silenziosi e le alternative equivalenti richiedono revisione.
+Una segnalazione scaricata resta locale: consegnala a chi ti ha fornito il
+materiale. Non vengono inviati automaticamente dati, quiz o segnalazioni.
+
+SE QUALCOSA NON SI APRE
+Verifica di aver estratto tutte le cartelle e attendi il caricamento iniziale.
+Conserva una copia dei tuoi dati prima di provare un altro browser. Non usare
+Azzeramento progressi come rimedio a un problema di caricamento.
+
+ENGLISH QUICK START
+Extract the entire ZIP, then open Matematica_su_misura.html in a current browser.
+Keep every subfolder beside it. No account or Internet connection is needed.
+The initial load includes all materials and may take a few seconds.
+Choose English in the toolbar. A starts from rules, B from cases, and Base
+contains course notes. These are presentation choices, not ability levels.
+Module 1 is available. Each test unlocks only the next module: 4/5 or 5/5
+immediately; 3/5 after review and confirmation; 0-2/5 requires another attempt.
+Tests can be attempted out of sequence; test 20 is final. Unlocks are retained.
+Use Workbook to read or export selected materials, and PDF + MP4 (ZIP) for a
+portable workbook. Practise on unlocked chapters; hints and solutions are
+separate. Exercise numbering does not indicate increasing difficulty.
+Completion ticks record activity, not mastery. Starting another session
+replaces current practice notes, with confirmation if they contain text.
+Export progress before updating or moving the app. Save annotated PDFs and
+study notes separately. GeowiType notebooks also have their own backup.
+Use Tab/Shift+Tab, Enter/Space and Escape. Accessibility and help explains
+known limitations. Audio reads interface text, not PDFs or exercise solutions.
+PDFs are not PDF/UA certified; silent videos still need equivalent alternatives.
+Downloaded accessibility reports are local and are not sent automatically.

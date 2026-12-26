@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#183f39" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob:; worker-src blob:; frame-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src data: blob:; media-src 'self' data: blob:; font-src data: blob:; connect-src blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <title>Matematica su misura</title>
+    <script src="runtime/theme-init.js"></script>
+    <link rel="stylesheet" href="styles/interface-01.css" />
+    <link rel="stylesheet" href="styles/accessibility.css" />
+  </head>
+  <body>
+    <noscript translate="no">Attiva JavaScript per usare il percorso interattivo. / Enable JavaScript to use the interactive course.</noscript>
+    <a class="skip" href="#main">Vai al contenuto</a>
+    <aside class="rail" id="site-sidebar">
+      <a class="brand" href="#" title="Matematica su misura, inizio"><span class="brandmark" aria-hidden="true">m<span>·</span></span><span>matematica<br /> <b>su misura</b></span></a>
+      <div class="rail-label">
+        IL TUO SPAZIO DI STUDIO
+      </div>
+      <nav aria-label="Passaggi del percorso">
+        <button data-step="0" class="navitem active"><span>01</span> Le tue preferenze</button>
+        <button data-step="1" class="navitem"><span>02</span> I tuoi argomenti</button>
+        <button data-step="2" class="navitem"><span>03</span> Il tuo quaderno</button>
+        <button id="pdf-reader-open" class="navitem"><span>04</span> Leggi un PDF</button>
+        <button data-step="3" class="navitem"><span>05</span> Esercizi liberi</button>
+        <button data-step="4" class="navitem"><span>06</span> I miei progressi</button>
+      </nav>
+      <div class="rail-bottom">
+        <span class="privacy-dot"></span>
+         Solo sul tuo dispositivo
+        <p>Nessun account.<br />Nessuna risposta inviata.<br />Formule e appunti offline.</p>
+        <button class="textbutton" id="reset">Ricomincia da zero</button>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <button
+          type="button"
+          id="sidebar-toggle"
+          class="sidebar-toggle"
+          aria-controls="site-sidebar"
+          aria-expanded="true"
+          translate="no">Chiudi menu</button>
+        <span>MATEMATICA PER L’ECONOMIA 1</span>
+        <div class="topbar-actions">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle"
+            aria-pressed="false"
+            aria-label="Modalità scura"
+            title="Modalità scura"
+            translate="no"><svg
+              class="theme-moon"
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" /></svg><svg
+              class="theme-sun"
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              aria-hidden="true"><circle cx="12" cy="12" r="4" /><path
+                d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg><span id="theme-label">Tema scuro</span></button>
+          <label class="language-control" for="site-language"><span>Lingua</span><select id="site-language" aria-label="Language / Lingua" translate="no"><option value="it" lang="it">Italiano</option><option value="en" lang="en">English</option></select></label>
+          <button
+            type="button"
+            class="textbutton"
+            id="tutorial-open"
+            aria-haspopup="dialog"
+            aria-controls="tutorial-dialog">Tutorial</button>
+          <button
+            type="button"
+            class="textbutton"
+            id="animations-open"
+            aria-controls="animation-player">Animazioni</button>
+          <button class="textbutton" id="help">Come funziona <span aria-hidden="true">↗</span></button>
+        </div>
+      </header>
+      <main id="main" tabindex="-1">
+        <div id="learning-summary"></div>
+        <div id="screen"></div>
+        <section id="pdf-study" hidden aria-label="PDF e appunti affiancati">
+          <p class="eyebrow">IL TUO SPAZIO DI STUDIO</p>
+          <h1>Leggi e prendi appunti.</h1>
+          <p>Il quaderno a destra, i tuoi appunti a sinistra. Trascina il divisore per regolare lo spazio.</p>
+          <div class="study-layout-controls">
+            <button id="study-swap" class="secondary-button">⇄ Inverti pannelli</button>
+            <label>Spazio appunti <input
+                id="study-width"
+                type="range"
+                min="25"
+                max="75"
+                value="50"
+                aria-label="Larghezza degli appunti" /><output id="study-width-label">50%</output></label>
+            <label>Altezza <input
+                id="study-height"
+                type="range"
+                min="480"
+                max="1100"
+                value="760"
+                aria-label="Altezza dei pannelli" /></label>
+          </div>
+          <div id="study-split">
+            <section id="notes-pane" class="study-pane" aria-label="Appunti personali">
+              <div class="pane-heading">
+                <h2>I tuoi appunti</h2>
+                <button
+                  id="formula-add"
+                  class="secondary-button"
+                  title="Apri il compositore di formule"
+                  aria-controls="formula-dialog"
+                  aria-expanded="false">＋ Formula</button>
+              </div>
+              <div class="notes-toolbar" role="toolbar" aria-label="Strumenti per gli appunti">
+                <button data-note-mode="text" aria-pressed="true">Tastiera</button>
+                <button data-note-mode="pen" aria-pressed="false">Penna</button>
+                <button data-note-mode="erase" aria-pressed="false">Gomma</button>
+                <button data-note-mode="move" aria-pressed="false">Sposta formule</button>
+                <label>Colore <input id="notes-color" type="color" value="#183f39" /></label>
+                <label>Tratto <input
+                    id="notes-size"
+                    type="range"
+                    min="1"
+                    max="12"
+                    value="3"
+                    aria-label="Spessore della penna" /></label>
+                <label><input id="notes-pen-only" type="checkbox" />Solo penna</label>
+                <button id="notes-undo" aria-label="Annulla ultima modifica">↶</button>
+                <button id="notes-redo" aria-label="Ripeti ultima modifica">↷</button>
+              </div>
+              <p class="smallprint notes-device">Mouse, touch o tavoletta collegata al dispositivo. La pressione viene usata se il browser la riceve dalla penna.</p>
+              <div
+                id="notes-scroll"
+                tabindex="0"
+                role="region"
+                aria-label="Area scorrevole degli appunti">
+                <div id="notes-sheet-wrap">
+                  <div id="notes-sheet">
+                    <div
+                      id="notes-text"
+                      contenteditable="plaintext-only"
+                      role="textbox"
+                      aria-label="Testo degli appunti"
+                      aria-multiline="true"
+                      data-placeholder="Scrivi qui i tuoi appunti…"></div>
+                    <canvas
+                      id="notes-ink"
+                      width="1000"
+                      height="1414"
+                      aria-label="Foglio per scrivere a mano"></canvas>
+                    <div id="notes-formulas"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="notes-pages">
+                <button id="notes-prev" aria-label="Pagina precedente">←</button>
+                <span id="notes-page-label">Pagina 1 di 1</span>
+                <button id="notes-next" aria-label="Pagina successiva">→</button>
+                <button id="notes-new">＋ Pagina</button>
+              </div>
+              <div class="notes-files">
+                <button id="notes-save" class="secondary-button">↓ Salva appunti</button>
+                <button id="notes-load" class="textbutton">Apri appunti</button>
+                <button id="notes-print" class="textbutton">Stampa / PDF</button>
+                <input id="notes-file" type="file" accept="application/json,.json" hidden />
+              </div>
+              <p id="notes-status" class="smallprint" role="status">Salva gli appunti per riaprirli con testo, tratti e formule modificabili.</p>
+            </section>
+            <div
+              id="study-divider"
+              role="separator"
+              tabindex="0"
+              aria-label="Ridimensiona PDF e appunti"
+              aria-orientation="vertical"
+              aria-valuemin="25"
+              aria-valuemax="75"
+              aria-valuenow="50">
+              <span>⋮</span>
+            </div>
+            <section id="pdf-pane" class="study-pane" aria-label="PDF selezionato">
+              <div class="pane-heading">
+                <h2>Il tuo PDF</h2>
+              </div>
+              <div class="pdf-study-actions">
+                <button class="primary" id="pdf-upload">Carica il tuo quaderno</button>
+                <button class="secondary-button" id="pdf-save" disabled>↓ Salva il PDF modificato</button>
+                <button class="textbutton" id="pdf-close" disabled>Chiudi PDF</button>
+                <input type="file" id="pdf-file" accept="application/pdf,.pdf" hidden />
+              </div>
+              <p id="pdf-status" role="status" aria-live="polite">Seleziona un PDF dalla cartella in cui lo hai salvato, di solito Download.</p>
+              <div id="pdf-frame-host"></div>
+              <p class="smallprint">Le annotazioni restano sul dispositivo. Salva prima di chiudere. Lettore <a href="https://github.com/mozilla/pdf.js" target="_blank" rel="noopener">Mozilla PDF.js</a>.</p>
+            </section>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer">
+        Appunti del corso trascritti da Francesco Romano
+        <span>Versione 3.0 · 20 moduli · Offline</span>
+        <button
+          type="button"
+          id="accessibility-open"
+          class="textbutton"
+          aria-haspopup="dialog"
+          aria-controls="modal"
+          translate="no">Accessibilità e guida</button>
+        <button id="scientific-references" class="textbutton science-link">Basi scientifiche e riferimenti</button>
+      </footer>
+    </div>
+    <section
+      id="storage-status"
+      class="persistence-warning"
+      hidden
+      aria-label="Salvataggio dei progressi">
+      <p role="alert" id="storage-message"></p>
+      <button id="storage-export" class="secondary-button">Esporta progressi</button>
+    </section>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <section id="interface-reading" hidden aria-label="Lettura della selezione" translate="no">
+      <button id="interface-read-selection" class="secondary-button" type="button">Ascolta selezione</button>
+      <audio
+        id="interface-audio"
+        controls
+        preload="none"
+        hidden
+        aria-label="Registrazione dell’interfaccia"></audio>
+      <label for="interface-reading-speed">Velocità</label>
+      <select id="interface-reading-speed" aria-label="Velocità della lettura"><option value="0.85">0,85×</option><option value="1" selected>1×</option><option value="1.15">1,15×</option></select>
+      <button id="interface-reading-stop" class="textbutton" type="button">Ferma e chiudi</button>
+      <span id="interface-reading-status" role="status"></span>
+    </section>
+    <section id="animation-player" hidden role="region" aria-label="Player delle animazioni">
+      <div class="animation-heading">
+        <h2 id="animation-title" tabindex="-1">Animazioni</h2>
+        <button
+          type="button"
+          id="animation-minimize"
+          class="iconbutton"
+          aria-label="Riduci o mostra il player"
+          aria-expanded="true">−</button>
+        <button type="button" id="animation-close" class="iconbutton" aria-label="Chiudi il player">×</button>
+      </div>
+      <div class="animation-content">
+        <video id="animation-video" controls playsinline preload="metadata"></video>
+        <label for="animation-module">Modulo</label><select id="animation-module"><option value="all">Moduli sbloccati</option></select>
+        <label for="animation-select">Animazione</label><select id="animation-select"></select>
+        <div class="animation-actions">
+          <button id="animation-previous" class="textbutton" type="button">Precedente</button>
+          <button id="animation-next" class="textbutton" type="button">Successiva</button>
+          <button id="animation-expand" class="textbutton" type="button" aria-pressed="false">Espandi o riduci</button>
+          <button id="animation-download" class="textbutton" type="button">Scarica MP4</button>
+        </div>
+        <p id="animation-error" class="warning" hidden>Il browser non riesce a riprodurre questo video. Scarica l’MP4 e aprilo con un lettore compatibile.</p>
+      </div>
+    </section>
+    <dialog id="modal" aria-labelledby="modal-title">
+      <div class="modal-top">
+        <h2 id="modal-title" tabindex="-1"></h2>
+        <button id="close-modal" class="iconbutton" aria-label="Chiudi finestra">×</button>
+      </div>
+      <div id="modal-body"></div>
+    </dialog>
+    <dialog
+      id="tutorial-dialog"
+      aria-labelledby="tutorial-title"
+      aria-describedby="tutorial-description">
+      <div class="tutorial-top">
+        <span id="tutorial-count" aria-live="polite" aria-atomic="true"></span>
+        <button type="button" id="tutorial-skip" class="textbutton">Salta tutorial</button>
+      </div>
+      <div id="tutorial-section" class="tutorial-section"></div>
+      <h2 id="tutorial-title" tabindex="-1"></h2>
+      <p id="tutorial-description"></p>
+      <p id="tutorial-tip"></p>
+      <div id="tutorial-progress" class="tutorial-progress" aria-hidden="true"></div>
+      <div class="tutorial-actions">
+        <button type="button" id="tutorial-previous" class="secondary-button">Indietro</button>
+        <button type="button" id="tutorial-next" class="primary">Avanti →</button>
+      </div>
+    </dialog>
+    <dialog id="formula-dialog" aria-labelledby="formula-title">
+      <div id="formula-heading" class="modal-top">
+        <h2 id="formula-title">Componi una formula</h2>
+        <button id="formula-close" class="iconbutton" aria-label="Chiudi formula">×</button>
+      </div>
+      <section id="formula-geowitype-panel" aria-label="GeowiType" translate="no" lang="it">
+        <p id="formula-geowitype-help">Scrivi direttamente la formula, poi scegli «Inserisci negli appunti». La bozza resta disponibile se chiudi il compositore.</p>
+        <p id="formula-geowitype-status" role="status"></p>
+        <iframe
+          id="formula-geowitype"
+          title="GeowiType — quaderno e compositore di formule in italiano"
+          aria-describedby="formula-geowitype-help"
+          data-src="tools/GeowiType.html?mate-notes=1&amp;quick=1"></iframe>
+        <button id="formula-geowitype-retry" class="secondary-button" type="button" hidden>Riprova ad aprire GeowiType</button>
+      </section>
+      <details id="formula-alternative">
+        <summary>Editor alternativo MathLive e codice LaTeX</summary>
+      <p class="smallprint">Scegli una struttura, poi riempi i riquadri. Tab passa al successivo; le frecce spostano il cursore.</p>
+      <label for="formula-module">Simboli per modulo</label>
+      <select id="formula-module">
+        <option value="all">Tutti i moduli</option>
+      </select>
+      <div id="formula-groups" role="group" aria-label="Categorie di simboli"></div>
+      <div id="formula-symbols" role="toolbar" aria-label="Simboli e strutture"></div>
+      <math-field
+          id="formula-mathfield"
+          math-virtual-keyboard-policy="manual"
+          aria-label="Editor visuale della formula"></math-field>
+      <div class="formula-editor-actions">
+        <button id="formula-keyboard" class="textbutton">⌨ Tastiera matematica</button>
+        <button id="formula-clear" class="textbutton">Pulisci</button>
+        <button id="formula-editor-undo" class="textbutton" aria-label="Annulla nell’editor">↶</button>
+        <button id="formula-editor-redo" class="textbutton" aria-label="Ripeti nell’editor">↷</button>
+      </div>
+      <div
+          id="formula-preview"
+          draggable="true"
+          tabindex="0"
+          role="group"
+          aria-label="Anteprima della formula"
+          aria-describedby="formula-status"
+          aria-disabled="true"></div>
+      <p id="formula-status" class="smallprint" role="status">L’anteprima diventa trascinabile quando la formula è completa.</p>
+      <details id="formula-source">
+        <summary>Codice LaTeX</summary>
+        <label for="formula-latex">Puoi anche modificare o incollare il codice</label>
+        <textarea id="formula-latex" rows="2" spellcheck="false"></textarea>
+        <button id="formula-copy" class="textbutton">Copia LaTeX</button>
+      </details>
+      <div class="formula-actions">
+        <button id="formula-insert" class="primary" disabled>Inserisci negli appunti</button>
+      </div>
+      <p class="smallprint">Trascina l’anteprima sul foglio. Usa ✎ per modificarla e A+/A− per ridimensionarla. Editor <a href="https://github.com/arnog/mathlive" target="_blank" rel="noopener">MathLive · MIT</a>, disponibile offline.</p>
+      </details>
+    </dialog>
+    <link rel="stylesheet" href="styles/katex-style.css" id="katex-style" />
+    <script src="runtime/embedded-02.js"></script>
+    <script src="runtime/embedded-03.js"></script>
+    <script id="formula-modules" type="application/json"></script>
+    <script src="data/formula-modules.js"></script>
+    <script src="runtime/embedded-05.js"></script>
+    <script src="runtime/embedded-06.js"></script>
+    <script id="book-data" type="application/json"></script>
+    <script src="data/book-data.js"></script>
+    <script id="pdf-reader-data" type="application/json"></script>
+    <script src="data/pdf-reader-data.js"></script>
+    <script id="locale-en" type="application/json"></script>
+    <script src="data/locale-en.js"></script>
+    <script src="data/narration.js"></script>
+    <script src="runtime/i18n.js"></script>
+    <script src="runtime/survey.js"></script>
+    <script src="runtime/engine.js"></script>
+    <script src="runtime/export.js"></script>
+    <script src="runtime/pdf-reader.js"></script>
+    <script src="runtime/study-notes.js"></script>
+    <script id="exercises-data" type="application/json"></script>
+    <script src="data/exercises-data.js"></script>
+    <script src="runtime/answer-check.js"></script>
+    <script src="runtime/profile-schema.js"></script>
+    <script src="runtime/progress.js"></script>
+    <script src="runtime/review.js"></script>
+    <script src="runtime/references.js"></script>
+    <script src="runtime/practice.js"></script>
+    <script id="unlock-data" type="application/json"></script>
+    <script src="data/unlock-data.js"></script>
+    <script src="runtime/learning.js"></script>
+    <script src="app/services/geowitype.js"></script>
+<script src="app/documents/latex-readability.js"></script>
+<script src="app/views/course.js"></script>
+<script src="app/services/glossary.js"></script>
+<script src="app/services/media.js"></script>
+<script src="app/ui/shell.js"></script>
+<script src="app/ui/accessibility.js"></script>
+<script src="app/services/documents.js"></script>
+<script src="app/controllers/course.js"></script>
+<script src="app/controllers/workbook.js"></script>
+<script src="app/ui/narration.js"></script>
+<script src="app/application.js"></script>
+    <script src="runtime/tutorial.js"></script>
+    <link rel="stylesheet" href="styles/geowitype.css" />
+    <link rel="stylesheet" href="styles/window.css" />
+  </body>
+</html>

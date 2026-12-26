@@ -1,0 +1,20 @@
+# Materiali locali e pacchetti da distribuire a parte
+*.zip
+*.apk
+*.aab
+*.jks
+*.keystore
+*.key
+*.pem
+*.p12
+.env*
+signing/
+privato/
+release/
+node_modules/
+__pycache__/
+tmp/
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

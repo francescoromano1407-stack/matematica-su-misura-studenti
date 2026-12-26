@@ -1,0 +1,6 @@
+# Conserva esattamente i byte verificati, anche su Windows.
+* -text
+*.mp3 binary
+*.pdf binary
+docs/corso/data/book-data.js -diff
+docs/corso/data/pdf-reader-data.js -diff

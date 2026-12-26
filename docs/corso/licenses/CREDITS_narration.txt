@@ -1,0 +1,25 @@
+REGISTRAZIONI LOCALI DELL'INTERFACCIA
+
+Le registrazioni sono generate prima della distribuzione. Il sito riproduce
+solo file MP3 locali; non contiene il motore o i modelli di sintesi vocale.
+
+Preparazione: Piper TTS 1.8.0 (motore neurale locale), codifica lameenc 1.8.1.
+Piper: https://github.com/OHF-Voice/piper1-gpl
+API: https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_PYTHON.md
+
+Italiano: it_IT-paola-medium.
+Scheda: https://huggingface.co/rhasspy/piper-voices/blob/main/it/it_IT/paola/medium/MODEL_CARD
+Dataset indicato nella scheda:
+https://huggingface.co/datasets/paolapersico1/Voice-Dataset-Italian
+La scheda del dataset dichiara CC0-1.0. Il modello e' un fine-tuning della voce
+Lessac media, come documentato nella relativa scheda.
+
+Inglese: en_US-ljspeech-high.
+Scheda: https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/high/MODEL_CARD
+Dataset: https://keithito.com/LJ-Speech-Dataset/
+La scheda indica il dataset come public domain.
+
+I testi di lettura delle espressioni matematiche sono scritti esplicitamente
+in src/narration/readings.json. I dati non provengono da PDF, risposte o
+appunti personali. Le impronte dei modelli usati e dei singoli file audio
+sono registrate nel catalogo.
