@@ -1,90 +1,88 @@
 # Matematica su misura
 
-**Matematica su misura** è un sistema di studio modulare nato dall’esperienza di due studenti di Economia e Commercio dell’Università di Torino. I materiali di questa edizione partono dagli appunti delle lezioni di **Matematica per l’economia I (SEM0096)** dell’anno accademico **2025/2026**, presso il Dipartimento di Scienze Economico-Sociali e Matematico-Statistiche (ESOMAS).
+**Matematica su misura** è un sistema di apprendimento modulare e adattivo nato dall’iniziativa di due studenti di Economia presso il Dipartimento di Scienze Economico-Sociali e Matematico-Statistiche (ESOMAS) dell'Università di **Torino**. Sviluppato a partire dai contenuti di **Matematica per l’economia I (SEM0096)** dell’anno accademico **2025/2026**, il progetto formalizza un’architettura didattica replicabile per qualsiasi insegnamento universitario.
 
-Nei **20 moduli** trovi spiegazioni, **100 esercizi svolti** e **31 animazioni**. Per ogni argomento puoi partire da una regola o da un esempio, metterti alla prova e raccogliere in un quaderno PDF i capitoli che ti servono.
+Nei **20 moduli** sono integrati esposizioni teoriche, **100 esercizi svolti** e **31 animazioni interattive**. Per ciascun argomento lo studente può scegliere il percorso cognitivo più adatto (deduttivo, induttivo o basato sugli appunti delle lezioni), verificare la propria preparazione e compilare un quaderno di studio personalizzato esportabile in PDF.
 
-[Scarica il corso per computer][zip] · [Scarica l’app Android][apk] · [Guida rapida (IT/EN)](docs/corso/LEGGIMI.txt)
+[Scarica per computer (ZIP)][zip] · [Scarica app Android (APK)][apk] · [Guida rapida (IT/EN)](docs/corso/LEGGIMI.txt)
 
 https://github.com/user-attachments/assets/68068156-2519-440f-9fdf-c89e1daf21f9
 
-## E se segui un altro corso?
+## Architettura didattica e flusso di utilizzo
 
-Confronta gli [argomenti del corso](#argomenti-del-corso) con il programma del tuo esame e scegli i moduli che ti interessano. Gli argomenti e i prerequisiti possono variare anche tra edizioni dello stesso corso.
-
-Il sistema è pensato per essere **esteso ad altri insegnamenti**, costruendo moduli con esempi, spiegazioni e verifiche adatti a ciascuna materia. Un modulo di statistica, per esempio, potrebbe partire da una domanda sugli affitti di cinque appartamenti. Se raddoppia solo l’affitto più alto, come cambiano la media e la mediana? Prova a prevederlo, verifica con i calcoli e annota nel quaderno come spiegheresti la differenza.
+1. **Accesso offline-first:** una volta scaricato il pacchetto da questo repository (è richiesto un account GitHub autorizzato), la piattaforma opera interamente in locale senza necessità di connessione o autenticazione.
+2. **Selezione del percorso cognitivo:** per ogni modulo è possibile impostare l’approccio espositivo preferito — deduttivo (**Versione A**), induttivo (**Versione B**) o aderente alle lezioni (**Versione Base**).
+3. **Valutazione formativa e sintesi:** gli esercizi guidati e i test di sblocco orientano il ripasso autonomo, consentendo di generare un quaderno PDF su misura (con animazioni MP4 allegate o sorgente LaTeX).
 
 ## Download e avvio
 
-Per scaricare i pacchetti da questo repository occorre accedere a GitHub con un account autorizzato. Una volta scaricati i file, il corso funziona interamente offline e non richiede alcun account.
-
-| Dispositivo | File | Istruzioni |
+| Dispositivo | File | Istruzioni operative |
 | --- | --- | --- |
-| Computer | [Matematica_modulare.zip][zip] (184 MB) | Estrai l’intero archivio in una cartella e apri `Matematica_su_misura.html` con un browser aggiornato. Al primo avvio il caricamento dei materiali richiede qualche secondo. |
-| Android (8 o successivo) | [Matematica-su-misura-3.0.3.apk][apk] (120 MB) | Installa l’app, che contiene già tutti i materiali (non serve lo ZIP). Assicurati che Android System WebView sia aggiornato. |
+| **Computer** (Windows / macOS) | [Matematica_modulare.zip][zip] (184 MB) | Estrai l’intero archivio in una cartella locale e apri `Matematica_su_misura.html` con un browser aggiornato (su macOS: tasto destro → *Apri con → Safari*). |
+| **Android** (8.0 o successivo) | [Matematica-su-misura-3.0.3.apk][apk] (120 MB) | Installa il pacchetto applicativo, che integra già tutti i materiali (non richiede lo ZIP). Verifica che *Android System WebView* sia aggiornato. |
+| **iPadOS e iOS** | [Matematica_modulare.zip][zip] o export da PC | La compatibilità nativa completa sui dispositivi Apple è in fase di verifica. Per la consultazione su iPad o iPhone è possibile esportare il quaderno da computer in formato **PDF + MP4 (ZIP)** e trasferirlo sul dispositivo. |
 
-> Se sul computer compare una pagina bianca, controlla di aver estratto tutto lo ZIP mantenendo `Matematica_su_misura.html` accanto alle sue sottocartelle. Se scarichi dalla pagina *Releases*, prendi `Matematica_modulare.zip` tra gli allegati della versione ed evita gli archivi *Source code*.
+> **Risoluzione pagina bianca su computer:** assicurati di aver estratto l’intero archivio mantenendo `Matematica_su_misura.html` nella medesima directory delle sue sottocartelle. Se scarichi dalla sezione *Releases*, seleziona `Matematica_modulare.zip` tra gli allegati della versione ed evita gli archivi *Source code*.
 
-### Come aprire il corso su Mac, iPad e iPhone
+## Impostazione metodologica dei moduli (A, B e Base)
 
-Su **Mac**, scarica [Matematica_modulare.zip][zip] e fai doppio clic sull’archivio nel Finder per estrarlo. Nella cartella ottenuta, fai clic con il tasto destro su `Matematica_su_misura.html` e scegli **Apri con → Safari** o un altro browser aggiornato.
+Ogni unità didattica affronta lo stesso nucleo concettuale secondo tre diverse architetture espositive. È possibile definire una preferenza globale in **Le tue preferenze** e modificarla granularmente modulo per modulo, combinando approcci differenti all’interno dello stesso quaderno:
 
-Su **iPad e iPhone**, tocca lo ZIP nell’app **File** per estrarlo. Apri la nuova cartella e tocca `Matematica_su_misura.html`. Potresti vedere solo un’anteprima se l’app non riesce a caricare gli esercizi e le animazioni dalle sottocartelle.
-
-La compatibilità del corso completo sui dispositivi Apple è ancora da verificare. Per leggere i capitoli e guardare le animazioni su iPad o iPhone, puoi anche esportare il quaderno da un computer con **PDF + MP4 (ZIP)** e trasferirlo sul dispositivo.
-
-## Le versioni dei moduli (A, B e Base)
-
-Ogni modulo è disponibile in tre versioni che trattano lo stesso argomento con un’impostazione diversa. Puoi scegliere la preferenza iniziale in **Le tue preferenze** e cambiarla liberamente modulo per modulo, anche combinando versioni diverse nello stesso quaderno.
-
-| Versione | Impostazione | Quando può tornare utile |
+| Versione | Approccio metodologico | Contesto d’uso consigliato |
 | --- | --- | --- |
-| **A · Dalla regola all’applicazione** | Parte dalla definizione o dalla regola e passa poi agli esempi. | Se ricordi già il procedimento e vuoi ricontrollare ipotesi e passaggi. |
-| **B · Dai casi alla regola** | Confronta alcuni esempi per arrivare alla formulazione generale. | Se una formula ti sembra astratta e preferisci vederne prima il comportamento su casi concreti. |
-| **Base · Appunti del corso** | Riporta gli appunti trascritti delle lezioni. | Se vuoi confrontare un passaggio con quanto visto a lezione. |
+| **A · Dalla regola all’applicazione** | Impostazione deduttiva: parte dalla definizione formale o dal teorema per giungere agli esempi applicativi. | Per consolidare il procedimento e verificare ipotesi, condizioni di validità e passaggi formali. |
+| **B · Dai casi alla regola** | Impostazione induttiva: muove dall’analisi di casi concreti per astrarre la formulazione generale. | Per costruire l’intuizione matematica prima di affrontare il formalismo della regola. |
+| **Base · Appunti del corso** | Ricostruzione sistematica e trascrizione strutturata delle lezioni frontali. | Per confrontare un passaggio o una dimostrazione con lo svolgimento presentato in aula. |
 
-Ad esempio, puoi usare la versione B per chiarire il significato di un limite, la A per ripassare le regole di derivazione e la Base per rivedere una dimostrazione.
+*Esempio di combinazione:* è possibile adottare la **Versione B** per intuire il comportamento locale di un limite, passare alla **Versione A** per sistematizzare le regole di derivazione e consultare la **Versione Base** per rivedere una dimostrazione formale.
 
-## Argomenti del corso
+## Programma e articolazione dei moduli
 
-| Moduli | Contenuti |
+| Moduli | Nucleo tematico |
 | --- | --- |
-| **01–05** | Grafici, logica e quantificatori, insiemi, numeri reali, cardinalità, massimi e minimi. |
-| **06–10** | Vettori e ottimi di Pareto, distanze, intorni, matrici, determinanti, funzioni e inverse. |
-| **11–15** | Limiti, continuità, derivate e tangenti, studio degli estremi, differenziale e Taylor. |
-| **16–17** | Derivate parziali, gradiente, piano tangente, matrice Hessiana e punti di sella. |
-| **18–20** | Integrali e somme di Riemann, valore medio, primitive e teorema fondamentale. |
+| **01–05** | Rappresentazione grafica, logica e quantificatori, teoria degli insiemi, numeri reali, cardinalità, estremi superiori e inferiori. |
+| **06–10** | Spazi vettoriali e ottimi di Pareto, metriche e intorni, algebra matriciale, determinanti, funzioni e invertibilità. |
+| **11–15** | Limiti, continuità, calcolo differenziale in una variabile, ottimizzazione libera, differenziale e sviluppi di Taylor. |
+| **16–17** | Calcolo differenziale in più variabili, gradiente, piano tangente, matrice Hessiana e punti di sella. |
+| **18–20** | Teoria dell’integrazione e somme di Riemann, teorema della media integrale, primitive e teorema fondamentale del calcolo. |
 
-Il modulo **01 (Grafici e strumenti di partenza)** è aperto fin dal primo avvio. Se ti interessa passare direttamente a un argomento più avanti, puoi comunque affrontare il test del modulo precedente: ad esempio, superando il test del modulo **12 (Continuità e discontinuità)** si sblocca subito il modulo **13 (Derivate e tangenti)**, anche senza aver completato i moduli precedenti.
+**Accesso non lineare:** il modulo **01 (Grafici e strumenti di partenza)** è accessibile fin dal primo avvio. Per affrontare direttamente un argomento avanzato senza completare l’intera sequenza propedeutica, è sufficiente superare il test del modulo immediatamente precedente (ad esempio, il superamento del test del modulo **12** sblocca direttamente il modulo **13**).
 
-## Esercizi liberi e test di ripasso
+## Pratica autonoma e valutazione formativa
 
-Gli **esercizi liberi** sono 100 (5 per capitolo) e permettono di fare pratica sui moduli sbloccati, lavorando su un singolo capitolo oppure su esercizi estratti a caso senza ripetizioni. Per ciascun esercizio puoi consultare un suggerimento e confrontare i tuoi passaggi con lo svolgimento completo. La spunta **Segna come svolto** serve solo a tenere traccia dell’attività (la valutazione è autonoma) e non sblocca nuovi capitoli.
+* **Esercizi liberi (100 esercizi, 5 per modulo):** consentono di esercitarsi sui moduli sbloccati per singolo capitolo oppure tramite estrazione casuale senza ripetizioni. Ogni esercizio include suggerimenti graduali e lo svolgimento analitico completo. L’indicatore **Segna come svolto** ha funzione esclusivamente auto-valutativa e non abilita nuovi moduli.
+* **Test di ripasso (progressione modulare):** prove da 5 quesiti a correzione automatica con revisione finale dei procedimenti. Il ventesimo modulo costituisce la verifica conclusiva del percorso.
 
-I **test di ripasso** servono invece a sbloccare i moduli successivi. Ogni test contiene 5 domande a correzione automatica, con revisione finale di risposte e procedimenti:
-
-| Risposte corrette | Esito |
+| Risposte corrette | Esito della verifica |
 | --- | --- |
-| **4 o 5** | Il modulo successivo si sblocca subito. |
-| **3** | Dopo aver rivisto gli errori puoi selezionare **Ho ripassato: conferma lo sblocco** (il punteggio resta 3/5). |
-| **Da 0 a 2** | Puoi consultare le soluzioni e riprovare quando vuoi. |
+| **4 o 5** | Sblocco immediato del modulo successivo. |
+| **3** | Previa revisione degli errori, è possibile selezionare **Ho ripassato: conferma lo sblocco** (il punteggio registrato resta 3/5). |
+| **Da 0 a 2** | Consultazione delle soluzioni e possibilità di ripetere la prova senza limitazioni. |
 
-Ogni test apre soltanto il modulo successivo, mentre il ventesimo è la verifica finale. Se ripeti un test con un punteggio più basso, gli sblocchi già ottenuti non vanno persi; i risultati servono solo a orientare il ripasso e non incidono sul voto d’esame.
+*Nota sulla progressione:* ripetere un test ottenendo un punteggio inferiore non revoca gli sblocchi già acquisiti; i risultati hanno finalità esclusivamente diagnostica e non incidono sulla valutazione d’esame ufficiale.
 
-## Quaderno, appunti e salvataggio dei progressi
+## Compilazione del quaderno, annotazioni e portabilità dei dati
 
-- **Composizione del quaderno**: in **I tuoi argomenti** puoi selezionare i moduli da includere (con **Lo includo**, oppure **Non sono sicuro** per una breve verifica facoltativa di orientamento) e creare il materiale con **Componi il mio quaderno**. Da **Il tuo quaderno** puoi sfogliare i capitoli, cambiare versione e scaricare il PDF, il pacchetto **PDF + MP4 (ZIP)** (per portare con te anche le animazioni) oppure il sorgente LaTeX.
-- **Appunti e formule**: in **Leggi un PDF** puoi annotare le pagine e affiancare un foglio di appunti; con **Formula** apri GeowiType per scrivere e inserire espressioni matematiche.
-- **Progressi e trasferimento dati**: in **I miei progressi** trovi il primo risultato, l’ultimo e il migliore per ogni test. I dati restano salvati in locale e sono separati tra computer e app Android: prima di cambiare dispositivo, browser o versione del corso conviene usare **I miei progressi → Esporta progressi** e poi **Importa progressi** nella nuova copia. I PDF annotati, il foglio degli appunti e i quaderni GeowiType vanno salvati a parte; avviare un nuovo allenamento sostituisce gli appunti della sessione di esercizi precedente.
+* **Generazione del quaderno:** nella sezione **I tuoi argomenti** è possibile selezionare i capitoli desiderati (**Lo includo**, oppure **Non sono sicuro** per una breve autovalutazione orientativa) e generare il documento tramite **Componi il mio quaderno**. Da **Il tuo quaderno** è possibile esportare il materiale in formato **PDF**, **PDF + MP4 (ZIP)** (integrando le animazioni per la fruizione offline) oppure come **sorgente LaTeX**.
+* **Strumenti di annotazione:** in **Leggi un PDF** è possibile annotare le pagine affiancando un foglio di lavoro; tramite **Formula** si accede a *GeowiType* per la composizione di espressioni matematiche.
+* **Persistenza e trasferimento dei progressi:** i dati di avanzamento sono salvati in locale nel browser o nell’applicazione. Prima di cambiare dispositivo, browser o versione del software, si raccomanda di utilizzare **I miei progressi → Esporta progressi** e reimportare il file tramite **Importa progressi** (i PDF annotati e i quaderni GeowiType richiedono un salvataggio separato).
 
-## Risorse e documentazione
+## Estendibilità ad altri insegnamenti
 
-- La sezione **Accessibilità e guida** all’interno del corso raccoglie le indicazioni su navigazione da tastiera, ingrandimento del testo e tema scuro; il tutorial iniziale si può riaprire in qualsiasi momento dalla barra superiore.
-- [Guida rapida in italiano e inglese](docs/corso/LEGGIMI.txt)
-- [Basi pedagogiche del progetto (PDF)](docs/basi-pedagogiche.pdf)
-- [Note della versione v3.0.3][versione]
-- [Impronte SHA-256 dei pacchetti][impronte]
-- [Licenze e crediti delle registrazioni](docs/corso/licenses/)
+Confronta gli [argomenti del corso](#programma-e-articolazione-dei-moduli) con il programma del tuo esame — anche avvalendoti di strumenti di intelligenza artificiale — per selezionare esclusivamente i moduli pertinenti, tenendo conto che contenuti e prerequisiti possono variare tra diverse edizioni dello stesso insegnamento.
+
+L’architettura del sistema è progettata per essere **generalizzata a qualsiasi disciplina universitaria**, affiancando a ogni materia repertori strutturati di esempi, trattazioni teoriche e verifiche formative. L’obiettivo è promuovere l’autonomia nello studio: lascia una stella al repository per supportare il progetto e adattalo al tuo percorso. Contattaci per confronti metodologici o collaborazioni.
+
+> **Esempio di trasposizione disciplinare (Statistica):** un modulo introduttivo sugli indici di posizione può partire dall’analisi dei canoni di locazione di cinque appartamenti: *se raddoppia esclusivamente il canone più elevato, come variano media aritmetica e mediana?* Lo studente formula una previsione, verifica analiticamente il risultato e formalizza nel proprio quaderno la diversa sensibilità dei due indicatori ai valori anomali.
+
+## Documentazione e accessibilità
+
+* **Accessibilità e usabilità:** supporto completo alla navigazione da tastiera, regolazione della dimensione tipografica, tema scuro e tutorial introduttivo riapribile dalla barra superiore (dettagli nella sezione interna *Accessibilità e guida*).
+* [Guida rapida in italiano e inglese](docs/corso/LEGGIMI.txt)
+* [Basi pedagogiche del progetto (PDF)](docs/basi-pedagogiche.pdf)
+* [Note della versione v3.0.3][versione]
+* [Impronte SHA-256 dei pacchetti][impronte]
+* [Licenze e crediti delle registrazioni](docs/corso/licenses/)
 
 ## Ideazione e contributi
 
@@ -92,7 +90,7 @@ Ogni test apre soltanto il modulo successivo, mentre il ventesimo è la verifica
 
 **Coideatore · Sviluppo tecnologico e progettazione dell’interfaccia**
 
-Coordina lo sviluppo della piattaforma e ne cura la revisione tecnica. Progetta l’interfaccia e realizza le funzionalità interattive del corso.
+Coordina lo sviluppo dell’architettura software e ne cura la revisione tecnica. Progetta l’interfaccia utente e implementa le funzionalità interattive della piattaforma.
 
 `#CoIdeazione` `#WebDevelopment` `#WebDesign` `#UIUXDesign` `#EducationalTechnology`
 
@@ -100,9 +98,13 @@ Coordina lo sviluppo della piattaforma e ne cura la revisione tecnica. Progetta 
 
 **Coideatore · Coordinamento progettuale e sperimentazione didattica**
 
-È il referente del progetto. Coordina il gruppo e i progetti pilota, monitora i risultati e cura il trasferimento delle competenze. Contribuisce a definire la metodologia didattica del corso.
+Referente istituzionale del progetto. Coordina il gruppo di lavoro e le sperimentazioni pilota, monitora gli esiti didattici e cura il trasferimento metodologico. Contribuisce alla definizione dell’impianto pedagogico del corso.
 
 `#CoIdeazione` `#LearningSciences` `#ProjectManagement` `#InstructionalDesign` `#KnowledgeTransfer`
+
+## Licenza
+
+Il codice sorgente dell’interfaccia è distribuito sotto licenza **MIT**, mentre i contenuti didattici (testi, esercizi svolti e animazioni) sono distribuiti sotto licenza **Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0 Internazionale (CC BY-NC-SA 4.0)**. Consulta il file [LICENSE](LICENSE) per i dettagli.
 
 [zip]: https://github.com/francescoromano1407-stack/matematica-su-misura-studenti/releases/download/v3.0.3/Matematica_modulare.zip
 [apk]: https://github.com/francescoromano1407-stack/matematica-su-misura-studenti/releases/download/v3.0.3/Matematica-su-misura-3.0.3.apk
